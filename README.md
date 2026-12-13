@@ -123,3 +123,4 @@ Formant shifting needs a voiced or pitched source to track. Noise, room tone, or
 Soundtoys Little AlterBoy is a trademark of Soundtoys, Inc. This page is an independent guide and is not affiliated with or endorsed by Soundtoys. Features and menu labels can change between plugin versions.
 
 <!-- m:e33314d698 -->
+
